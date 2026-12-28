@@ -19,13 +19,20 @@ Ein 3D-Tischtennisspiel für den Browser, gebaut mit [Three.js](https://threejs.
 | Zielen | beim Treffen zur Seite wischen |
 | Pause | Esc oder P |
 
+Die Ballspur zeigt den Spin: orange für viel Topspin oder Kurve, blau für Unterschnitt. Blaue Bälle nicht nur blocken, sonst landen sie im Netz.
+
 ## Umfang
 
-- Drei Gegner: Anfänger, Verein, Profi
-- Ein Satz, zwei Gewinnsätze oder endloses Training mit gespeichertem Rekord
+- **Turnier:** sechs Gegner mit eigenem Stil und eigenen Schwächen, von Lotte bis Soraya
+- **Freies Spiel:** Anfänger, Verein und Profi, ein Satz oder zwei Gewinnsätze
+- **Training** mit gespeichertem Rekord
+- **Orte:** Turnhalle, Park und Dachterrasse
+- **Schläger:** sechs Modelle mit Tempo, Spin und Kontrolle, fünf davon zum Freischalten
+- **Erfolge und Tagesaufgabe**, Zeitlupe nach tollen Ballwechseln
 - Ballphysik mit Luftwiderstand, Drall, Aufsprung und Netzkante
-- Sätze bis 11 mit zwei Punkten Vorsprung, Aufschlagwechsel, Wiederholung bei Netzaufschlag
 
 ## Aufbau
 
-Alles steckt in `index.html`: Physik, Gegner, Regeln, Ton, Oberfläche und 3D-Szene, jeweils mit einer Kommentarzeile überschrieben. Die Gegnerstärken stehen in der Tabelle `LV`.
+Alles steckt in `index.html`, jeder Abschnitt hat eine Kommentarzeile. Zum Anpassen: `LV` (freie Gegner), `TOUR` (Turnier), `BATS` (Schläger), `ACH` (Erfolge), `TASKS` (Tagesaufgaben), `BUILD` (Orte).
+
+Der Spielstand liegt im `localStorage` unter `tt-save`. Die älteren Schlüssel `tt-record`, `tt-set` und `tt-mute` gelten weiter.
